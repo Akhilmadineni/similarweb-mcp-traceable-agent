@@ -1,0 +1,74 @@
+[
+  {
+    "domain": "asana.com",
+    "month": "2026-09",
+    "country": "us",
+    "device": "desktop",
+    "metric": "estimated_visits",
+    "granularity": "monthly",
+    "unit": "visits",
+    "value": 8800000,
+    "evidence": "evidence-01.json",
+    "status": "observed"
+  },
+  {
+    "domain": "asana.com",
+    "month": "2026-10",
+    "country": "us",
+    "device": "desktop",
+    "metric": "estimated_visits",
+    "granularity": "monthly",
+    "unit": "visits",
+    "value": 9500000,
+    "evidence": "evidence-01.json",
+    "status": "observed"
+  },
+  {
+    "domain": "monday.com",
+    "month": "2026-09",
+    "country": "us",
+    "device": "desktop",
+    "metric": "estimated_visits",
+    "granularity": "monthly",
+    "unit": "visits",
+    "value": 8300000,
+    "evidence": "evidence-02.json",
+    "status": "observed"
+  },
+  {
+    "domain": "monday.com",
+    "month": "2026-10",
+    "country": "us",
+    "device": "desktop",
+    "metric": "estimated_visits",
+    "granularity": "monthly",
+    "unit": "visits",
+    "value": 8600000,
+    "evidence": "evidence-02.json",
+    "status": "observed"
+  },
+  {
+    "domain": "clickup.com",
+    "month": "2026-09",
+    "country": "us",
+    "device": "desktop",
+    "metric": "estimated_visits",
+    "granularity": "monthly",
+    "unit": "visits",
+    "value": 5800000,
+    "evidence": "evidence-03.json",
+    "status": "observed"
+  },
+  {
+    "domain": "clickup.com",
+    "month": "2026-10",
+    "country": "us",
+    "device": "desktop",
+    "metric": "estimated_visits",
+    "granularity": "monthly",
+    "unit": "visits",
+    "value": null,
+    "evidence": "evidence-03.json",
+    "status": "missing"
+  }
+]

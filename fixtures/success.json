@@ -1,0 +1,72 @@
+{
+  "source": "synthetic",
+  "description": "Invented instructional figures, not actual Similarweb data or actual traffic.",
+  "responses": {
+    "asana.com": {
+      "domain": "asana.com",
+      "country": "us",
+      "device": "desktop",
+      "metric": "estimated_visits",
+      "granularity": "monthly",
+      "unit": "visits",
+      "months": [
+        "2026-09",
+        "2026-10"
+      ],
+      "rows": [
+        {
+          "month": "2026-09",
+          "value": 8800000
+        },
+        {
+          "month": "2026-10",
+          "value": 9500000
+        }
+      ]
+    },
+    "monday.com": {
+      "domain": "monday.com",
+      "country": "us",
+      "device": "desktop",
+      "metric": "estimated_visits",
+      "granularity": "monthly",
+      "unit": "visits",
+      "months": [
+        "2026-09",
+        "2026-10"
+      ],
+      "rows": [
+        {
+          "month": "2026-09",
+          "value": 8300000
+        },
+        {
+          "month": "2026-10",
+          "value": 8600000
+        }
+      ]
+    },
+    "clickup.com": {
+      "domain": "clickup.com",
+      "country": "us",
+      "device": "desktop",
+      "metric": "estimated_visits",
+      "granularity": "monthly",
+      "unit": "visits",
+      "months": [
+        "2026-09",
+        "2026-10"
+      ],
+      "rows": [
+        {
+          "month": "2026-09",
+          "value": 5800000
+        },
+        {
+          "month": "2026-10",
+          "value": 5480000
+        }
+      ]
+    }
+  }
+}

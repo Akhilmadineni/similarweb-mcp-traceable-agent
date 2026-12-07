@@ -1,0 +1,41 @@
+[
+  {
+    "domain": "asana.com",
+    "months": [
+      "2026-09",
+      "2026-10"
+    ],
+    "previous": 8800000,
+    "current": 9500000,
+    "absolute_change": 700000,
+    "percentage_change": "7.95",
+    "status": "complete",
+    "evidence": "evidence-01.json"
+  },
+  {
+    "domain": "monday.com",
+    "months": [
+      "2026-09",
+      "2026-10"
+    ],
+    "previous": 8300000,
+    "current": 8600000,
+    "absolute_change": 300000,
+    "percentage_change": "3.61",
+    "status": "complete",
+    "evidence": "evidence-02.json"
+  },
+  {
+    "domain": "clickup.com",
+    "months": [
+      "2026-09",
+      "2026-10"
+    ],
+    "previous": 5800000,
+    "current": null,
+    "absolute_change": null,
+    "percentage_change": null,
+    "status": "incomplete",
+    "evidence": "evidence-03.json"
+  }
+]

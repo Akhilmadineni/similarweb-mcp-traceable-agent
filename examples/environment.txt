@@ -1,0 +1,4 @@
+Python 3.13.5
+Offline runs and tests executed in the current container.
+Runtime UTC timestamp: 2026-12-07T17:58:10.296022+00:00
+No network, MCP SDK or LLM credentials used for these executions.

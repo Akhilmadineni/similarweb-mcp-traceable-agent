@@ -1,0 +1,17 @@
+{
+  "domains": ["asana.com", "monday.com", "clickup.com"],
+  "months": ["2026-09", "2026-10"],
+  "country": "us",
+  "device": "desktop",
+  "metric": "estimated_visits",
+  "max_tool_calls": 3,
+  "live": {
+    "endpoint": "https://mcp.similarweb.com",
+    "api_key_env": "SIMILARWEB_API_KEY",
+    "tool_name": null,
+    "availability_confirmed": false,
+    "argument_template": {},
+    "response_map": null,
+    "expected_metadata": null
+  }
+}

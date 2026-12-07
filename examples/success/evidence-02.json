@@ -1,0 +1,51 @@
+{
+  "source": "synthetic",
+  "retrieved_at": "2026-12-07T17:57:15.479170+00:00",
+  "tool": "fixture_monthly_visits",
+  "arguments": {
+    "domain": "monday.com",
+    "months": [
+      "2026-09",
+      "2026-10"
+    ],
+    "country": "us",
+    "device": "desktop",
+    "metric": "estimated_visits",
+    "granularity": "monthly",
+    "unit": "visits"
+  },
+  "requested_scope": {
+    "domain": "monday.com",
+    "months": [
+      "2026-09",
+      "2026-10"
+    ],
+    "country": "us",
+    "device": "desktop",
+    "metric": "estimated_visits",
+    "granularity": "monthly",
+    "unit": "visits"
+  },
+  "response": {
+    "domain": "monday.com",
+    "country": "us",
+    "device": "desktop",
+    "metric": "estimated_visits",
+    "granularity": "monthly",
+    "unit": "visits",
+    "months": [
+      "2026-09",
+      "2026-10"
+    ],
+    "rows": [
+      {
+        "month": "2026-09",
+        "value": 8300000
+      },
+      {
+        "month": "2026-10",
+        "value": 8600000
+      }
+    ]
+  }
+}

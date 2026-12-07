@@ -1,0 +1,51 @@
+{
+  "source": "synthetic",
+  "retrieved_at": "2026-12-07T17:57:15.479679+00:00",
+  "tool": "fixture_monthly_visits",
+  "arguments": {
+    "domain": "clickup.com",
+    "months": [
+      "2026-09",
+      "2026-10"
+    ],
+    "country": "us",
+    "device": "desktop",
+    "metric": "estimated_visits",
+    "granularity": "monthly",
+    "unit": "visits"
+  },
+  "requested_scope": {
+    "domain": "clickup.com",
+    "months": [
+      "2026-09",
+      "2026-10"
+    ],
+    "country": "us",
+    "device": "desktop",
+    "metric": "estimated_visits",
+    "granularity": "monthly",
+    "unit": "visits"
+  },
+  "response": {
+    "domain": "clickup.com",
+    "country": "us",
+    "device": "desktop",
+    "metric": "estimated_visits",
+    "granularity": "monthly",
+    "unit": "visits",
+    "months": [
+      "2026-09",
+      "2026-10"
+    ],
+    "rows": [
+      {
+        "month": "2026-09",
+        "value": 5800000
+      },
+      {
+        "month": "2026-10",
+        "value": 5480000
+      }
+    ]
+  }
+}
